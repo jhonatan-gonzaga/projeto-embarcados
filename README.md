@@ -4,7 +4,6 @@
 
 Protótipo que combina sensores ambientais, visão computacional e notificações para identificar uma possível criança sozinha em um veículo sob condições de risco. Um ESP32 monitora temperatura, umidade e monóxido de carbono (CO); uma Raspberry Pi coordena a observação por câmera OAK-D e, quando o alerta é confirmado, envia a evidência pelo Telegram.
 
-> Este documento organiza o conteúdo da [apresentação do projeto](slideEmbarcados.pptx). O repositório contém a apresentação e este README com suas imagens; os códigos, modelos de IA e arquivos de configuração citados nos slides não estão disponíveis aqui.
 
 ## Arquitetura
 
