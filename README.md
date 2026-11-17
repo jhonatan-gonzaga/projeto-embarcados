@@ -1,6 +1,10 @@
+
+
+
 # Sistema embarcado de monitoramento veicular
 
 **Detecção de crianças sozinhas e de riscos ambientais em tempo real**
+https://github.com/user-attachments/assets/149399e9-e596-417e-9821-9913be73028d
 
 Protótipo que combina sensores ambientais, visão computacional e notificações para identificar uma possível criança sozinha em um veículo sob condições de risco. Um ESP32 monitora temperatura, umidade e monóxido de carbono (CO); uma Raspberry Pi coordena a observação por câmera OAK-D e, quando o alerta é confirmado, envia a evidência pelo Telegram.
 
